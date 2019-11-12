@@ -19,7 +19,7 @@ workflows:
   internal:
     steps:
     - activate-ssh-key:
-        {% raw %}run_if: '{{getenv "SSH_RSA_PRIVATE_KEY" | ne ""}}'{%- endraw %}
+        run_if: '{{getenv "SSH_RSA_PRIVATE_KEY" | ne ""}}'
     - git-clone: {}
     - cache-pull: {}
     - bitrise-step-install-bundler: {}
@@ -36,7 +36,7 @@ workflows:
   test:
     steps:
     - activate-ssh-key:
-        {% raw %}run_if: '{{getenv "SSH_RSA_PRIVATE_KEY" | ne ""}}'{%- endraw %}
+        run_if: '{{getenv "SSH_RSA_PRIVATE_KEY" | ne ""}}'
     - git-clone: {}
     - cache-pull: {}
     - bitrise-step-install-bundler: {}
@@ -55,7 +55,7 @@ workflows:
   bootstrap_carthage:
     steps:
     - activate-ssh-key:
-        {% raw %}run_if: '{{getenv "SSH_RSA_PRIVATE_KEY" | ne ""}}'{%- endraw %}
+        run_if: '{{getenv "SSH_RSA_PRIVATE_KEY" | ne ""}}'
     - git-clone: {}
     - cache-pull: {}
     - script:
@@ -77,7 +77,7 @@ workflows:
   release:
     steps:
     - activate-ssh-key:
-        {% raw %}run_if: '{{getenv "SSH_RSA_PRIVATE_KEY" | ne ""}}'{%- endraw %}
+        run_if: '{{getenv "SSH_RSA_PRIVATE_KEY" | ne ""}}'
     - git-clone: {}
     - cache-pull: {}
     - bitrise-step-install-bundler: {}

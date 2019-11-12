@@ -1,4 +1,4 @@
 Welcome to the swift-project-template wiki!
 
-[bitrise.yml example](./bitrise)
+[bitrise.yml example](./Bitrise config)
 

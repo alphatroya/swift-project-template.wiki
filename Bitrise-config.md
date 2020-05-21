@@ -67,7 +67,7 @@ workflows:
             # debug log
             set -x
 
-            carthage bootstrap --no-use-binaries --platform iOS --cache-builds
+            mint run carthage bootstrap --no-use-binaries --platform iOS --cache-builds
         title: Build Carthage
     - deploy-to-bitrise-io: {}
     - cache-push:
